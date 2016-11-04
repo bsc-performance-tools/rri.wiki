@@ -53,7 +53,7 @@ This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which contains
 
     rri nemo.exe.128tasks.chop1.clustered.folding
 
-RRI have several interesting options (options are shown using the command `rri -h`.
+RRI have several interesting options (options are shown using the command `rri -h`).
 
 General options:
 - -i <file>: enables to apply the process on a single callerdata file. The usage of this parameter is not recommended. See -r instead.
