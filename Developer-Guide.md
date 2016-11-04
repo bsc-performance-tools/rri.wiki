@@ -1,7 +1,7 @@
 # Downloading, compiling and/or installing required tools
 
-(Clustering)[https://tools.bsc.es/downloads]
-(Folding)[https://github.com/bsc-performance-tools/folding]
+[https://tools.bsc.es/downloads](Clustering)
+[https://github.com/bsc-performance-tools/folding](Folding)
 
 # Downloading, compiling and installing RRI
 
@@ -17,5 +17,4 @@ The recursive flag enables to automatically retrieve the (lpaggreg)[https://gith
     cmake -DCMAKE_INSTALL_PREFIX=/path/to/install/directory ..
     make
     make install
-
 
