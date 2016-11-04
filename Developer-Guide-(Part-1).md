@@ -20,7 +20,10 @@ The recursive flag enables to automatically retrieve the [lpaggreg](https://gith
 
 # Taking in hands RRI
 
-## Applying RRI on the Nemo trace
+## Applying folding on Nemo trace
+
+First, I advise you to read the [folding guide](https://tools.bsc.es/sites/default/files/documentation/folding-1.0-user-guide.pdf) to understand the principle of this tool.
+
 
 You will find an example trace in `rri/samples`
 
@@ -28,13 +31,13 @@ You will find an example trace in `rri/samples`
 
 This trace is already clustered. Delete `nemo.exe.128tasks.chop1.clustered.folding`:
 
-    rm nemo.exe.128tasks.chop1.clustered.folding
+    rm -fr nemo.exe.128tasks.chop1.clustered.folding
 
 Now, apply the folding on this trace:
 
-    folding nemo.exe.128tasks.chop1.clustered.folding "Cluster ID"
+    folding nemo.exe.128tasks.chop1.clustered.prv "Cluster ID"
 
-This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which the folding trace and many files. Those are the most important:
+This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which contains the folded trace and many files. Those are the most important:
 
 - gnuplot files `nemo.exe.128tasks.chop1.clustered.codeblocks.fused.any.any.any.[Cluster].Groupe_0.[counter].gnuplot` showing the temporal behavior of the corresponding _cluster_ as well as the performance _counter_ evolution.
 - csv files: 
@@ -46,3 +49,7 @@ This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which the fold
 - `*.[cluster].callerdata: for each synthetic instance _cluster_, the data about the samples that have been gathered by the folding. It mainly consists in the MSA aligned callstack.
 - `*.stats`: statistics about each synthetic instance _cluster_ (number of instances, duration, etc.)
 - `nemo.exe.128tasks.chop1.clustered.codeblocks.fused.folded.prv` + `pcf` + `row`: folded paraver trace
+
+## Applying RRI on folded trace
+
+   rri nemo.exe.128tasks.chop1.clustered.folding
