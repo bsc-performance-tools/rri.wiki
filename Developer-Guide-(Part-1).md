@@ -124,7 +124,7 @@ Some relics:
 The aggregation strength chosen for these representations corresponds to the best parameter present in the `info.csv` file
 
 ### Question 1
-> Focusing on `parts_[counter].pdf` and `parts_[counter]_callstack.pdf`, describes what happens in Cluster 1 (routines running, their behavior, their performance)
+> Focusing on `parts_[counter].pdf` and `parts_[counter]_callstack.pdf`, describe what happens in Cluster 1 (routines running, their behavior, their performance)
 
 ## Profiling
 
