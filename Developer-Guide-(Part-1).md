@@ -45,7 +45,7 @@ This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which contains
     - `*.interpolate.csv`: the performance counter curves interpolated using _Kriging_
     - `*.slope.csv`: the performance counter slopes from the interpolate curves
 - `*.callerdata.regions`: information about the position of generated synthetic instances
-- `*.[cluster].callerdata: for each synthetic instance _cluster_, the data about the samples that have been gathered by the folding. It mainly consists in the MSA aligned callstack.
+- `*.[cluster].callerdata`: for each synthetic instance _cluster_, the data about the samples that have been gathered by the folding. It mainly consists in the MSA aligned callstack.
 - `*.stats`: statistics about each synthetic instance _cluster_ (number of instances, duration, etc.)
 - `nemo.exe.128tasks.chop1.clustered.codeblocks.fused.folded.prv` + `pcf` + `row`: folded paraver trace
 
@@ -81,10 +81,10 @@ Let's move to Cluster 1:
     cd Cluster_1
     ls
 
-There is 5 files:
-- `info.csv`
-- `qualities.csv`
-- `partitions.csv`
-- `routines.csv`
-- `detailed_partition.csv`
+There is 5 files containing data about the aggregations that are generated:
+- `info.csv`: general information: aggregation score, interesting parameter 1, interesting parameter 2, best parameter, time slice number
+- `qualities.csv`: data about the quality curves: parameter, complexity reduction, information loss
+- `partitions.csv`: file related to the timeline representation: parameter, aggregate start timestamp, aggregate end timestamp, routine selected
+- `routines.csv`: file related to the timeline representation: parameter, timestamp, codeline (position in the file)
+- `detailed_partition.csv`: file related to the callstack representation: parameter, aggregate start timestamp, aggregate end timestamp, routine, proportion, callstack level (top is 0, bottom is n)
 
