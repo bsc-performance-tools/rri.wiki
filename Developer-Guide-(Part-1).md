@@ -144,7 +144,7 @@ A directory `nemo.exe.128tasks.chop1.clustered.folding.rri.profiling` has been g
     ls
 
 It contains text files `[counter]` as well as pdf files `[counter].pdf`.
-Text files are csv: function, counter, average counter value, total exclusive execution time, list of cluster involving this function. The pdf show a flat profile showing the performance counter average value for each function, sorted by execution time duration. Clusters involving this function are shown to help the user to focus on the most interesting clusters.
+Text files are csv: function, counter, average counter value, total exclusive execution time, list of clusters involving this function. The pdf shows a flat profile showing the performance counter average value for each function, sorted by execution time duration. Clusters involving this function are shown to help the user to focus on the most interesting clusters.
     
 
     
