@@ -34,7 +34,7 @@ Now, apply the folding on this trace:
 
     folding nemo.exe.128tasks.chop1.clustered.folding "Cluster ID"
 
-This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which the folding trace and many files:
+This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which the folding trace and many files. Those are the most important:
 
 - gnuplot files `nemo.exe.128tasks.chop1.clustered.codeblocks.fused.any.any.any.[Cluster].Groupe_0.[counter].gnuplot` showing the temporal behavior of the corresponding _cluster_ as well as the performance _counter_ evolution.
 - csv files: 
@@ -42,5 +42,7 @@ This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which the fold
     - `*.groups.csv`: 
     - `*.interpolate.csv`: the performance counter curves interpolated using _Kriging_
     - `*.slope.csv`: the performance counter slopes from the interpolate curves
-
-
+- `*.callerdata.regions`: information about the position of generated synthetic instances
+- `*.[cluster].callerdata: for each synthetic instance _cluster_, the data about the samples that have been gathered by the folding. It mainly consists in the MSA aligned callstack.
+- `*.stats`: statistics about each synthetic instance _cluster_ (number of instances, duration, etc.)
+- `nemo.exe.128tasks.chop1.clustered.codeblocks.fused.folded.prv` + `pcf` + `row`: folded paraver trace
