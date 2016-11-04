@@ -22,8 +22,7 @@ The recursive flag enables to automatically retrieve the [lpaggreg](https://gith
 
 ## Applying folding on Nemo trace
 
-First, I advise you to read the [folding guide](https://tools.bsc.es/sites/default/files/documentation/folding-1.0-user-guide.pdf) to understand the principle of this tool.
-
+First, I advise you to read the [folding guide](https://tools.bsc.es/sites/default/files/documentation/folding-1.0-user-guide.pdf) to understand the principle of this tool. Globally, RRI processes the folding output to generate several aggregated representations of the temporal behavior of each synthetic instances/cluster that have been detected through the clustering and the folding.
 
 You will find an example trace in `rri/samples`
 
@@ -52,4 +51,15 @@ This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which contains
 
 ## Applying RRI on folded trace
 
-   rri nemo.exe.128tasks.chop1.clustered.folding
+    rri nemo.exe.128tasks.chop1.clustered.folding
+
+RRI have several interesting options (options are shown using the command `rri -h`.
+
+General options:
+- -i <file>: enables to apply the process on a single callerdata file.
+- -h : print help
+- -o <directory>: enables to change the output directory name. RRI won't erase any existing directory having the same name.
+
+Aggregation options:
+- -ts [integer]: when performing the aggregation, the time dimension is discretized. More their number increases, more the representation is fine grained 
+
