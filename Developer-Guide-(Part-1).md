@@ -51,6 +51,8 @@ This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which contains
 
 ## Applying RRI on folded trace
 
+Before starting this section, I advise you to read the RRI paper.
+
     rri nemo.exe.128tasks.chop1.clustered.folding
 
 RRI have several interesting options (options are shown using the command `rri -h`).
