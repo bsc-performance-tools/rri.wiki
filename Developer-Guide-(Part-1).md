@@ -108,7 +108,7 @@ Let's go back to CLuster_1 to see what has changed
     cd *rri/Cluster_1
     ls
 
-Many `*.pdf` files have been generated
+Many `*.pdf` files have been generated.
 We distinguish:
 
 - `parts_[counter].pdf`: shows a timeline with the most relevant routines, the codeline executed, and a curve showing the performance counter behavior
@@ -120,6 +120,8 @@ Some relics:
 - `parts_best.pdf`: timeline only
 - `parts_callstack*.pdf`: different version of the callstack
 - some hidden files that correspond to performance counter curves and slopes
+
+The aggregation strength chosen for these representations corresponds to the best parameter present in the `info.csv` file
 
 ### Question 1
 > Focusing on `parts_[counter].pdf` and `parts_[counter]_callstack.pdf`, describes what happens in Cluster 1 (routines running, their behavior, their performance)
@@ -149,5 +151,14 @@ A directory `nemo.exe.128tasks.chop1.clustered.folding.rri.profiling` has been g
 It contains text files `[counter]` as well as pdf files `[counter].pdf`.
 Text files are csv: function, counter, average counter value, total exclusive execution time, list of clusters involving this function. The pdf shows a flat profile showing the performance counter average value for each function, sorted by execution time duration. Clusters involving this function are shown to help the user to focus on the most interesting clusters.
     
-# 
+## Analyze the RRI trace using Paraver
+
+Go back to the RRI directory
+   
+    cd ..
+    wxparaver nemo.exe.128tasks.chop1.clustered.codeblocks.fused.folded.rri.prv
+
+File > Load Configuration > /path/to/install/directory/cfg/win-rri.cfg
+
+You will see a Gantt Chart like, showing, for each synthetic instance, the timeline, similarly to what we generated with the R script. Each synthetic instance can be related to the Cluster ID using the `clusterID_window.cfg` configuration.
     
