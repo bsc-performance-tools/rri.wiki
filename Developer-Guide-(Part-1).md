@@ -99,7 +99,7 @@ Now apply the visualization rendering
 
     rri-visualize -t 4 nemo.exe.128tasks.chop1.clustered.folding.rri
 
-Let's go back to CLuster_1 to see what have changed
+Let's go back to CLuster_1 to see what has changed
 
     cd *rri/Cluster_1
     ls
@@ -107,3 +107,8 @@ Let's go back to CLuster_1 to see what have changed
 Many `*.pdf` files have been generated
 We distinguish:
 
+- `parts_[counter].pdf`: shows a timeline with the most relevant routines, the codeline executed, and a curve showing the performance counter behavior
+- `parts_[counter]_callstack.pdf`: same principle, but the timeline is replaced by a representation of the callstack over time
+- `qualities.pdf`: shows the information loss and complexity reduction curve depending on the value of the parameter p
+- `qualities2.pdf`: shows the information loss vs the complexity reduction.
+- `parts_best.pdf`:
