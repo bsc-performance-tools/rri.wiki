@@ -56,10 +56,15 @@ This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which contains
 RRI have several interesting options (options are shown using the command `rri -h`.
 
 General options:
-- -i <file>: enables to apply the process on a single callerdata file.
+- -i <file>: enables to apply the process on a single callerdata file. The usage of this parameter is not recommended. See -r instead.
 - -h : print help
 - -o <directory>: enables to change the output directory name. RRI won't erase any existing directory having the same name.
+- -r: apply rri on a single region. Can be used several times to involve several regions. usefull to discard regions that are not a point of interest.
 
 Aggregation options:
-- -ts [integer]: when performing the aggregation, the time dimension is discretized. More their number increases, more the representation is fine grained 
-
+- -ts [integer]: when performing the aggregation, the time dimension is discretized. More their number increases, more the representation is fine grained, but it also increases the computation time (o2). 100 or 200 are good values.
+- -th [float]: rri returns several representations with different aggregation strengths. `th` is comprised between
+0 and 1. More it values decreases, more the number of retrieved aggregations increases, but at a higher computation time. 0.001 is a good value. This parameter generally does not need to be tuned.
+- -mp [float]: one of RRI's representation is a timeline showing the main routines over time. These routines are the topmost level routines that have an execution time proportion on the corresponding temporal aggregate above `mp`.
+Decreasing this value tends to select topmore level routines, while increasing it selects bottom level routines.
+A value between 0.6 and 0.8 is generally good.
