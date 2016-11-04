@@ -38,9 +38,9 @@ This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which the fold
 
 - gnuplot files `nemo.exe.128tasks.chop1.clustered.codeblocks.fused.any.any.any.[Cluster].Groupe_0.[counter].gnuplot` showing the temporal behavior of the corresponding _cluster_ as well as the performance _counter_ evolution.
 - csv files: 
-    - *.dump.csv
-    - *.groups.csv
-    - *.interpolate.csv: the performance counter curves interpolated using _Kriging_
-    - *.slope.csv: the performance counter slopes from the interpolate curves
+    - `*.dump.csv`
+    - `*.groups.csv`
+    - `*.interpolate.csv`: the performance counter curves interpolated using _Kriging_
+    - `*.slope.csv`: the performance counter slopes from the interpolate curves
 
 
