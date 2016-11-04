@@ -77,7 +77,7 @@ Let's see what it contains:
     cd nemo.exe.128tasks.chop1.clustered.folding.rri
     ls
 
-we distinguish some copies of the folding csv files. Also, a paraver trace `nemo.exe.128tasks.chop1.clustered.codeblocks.fused.folded.rri.prv` that containes the rri timeline. We'll see later how to analyze with Paraver. Finally, a `*.profiling.csv` which contains flat profile data.
+we distinguish some copies of the folding csv files. Also, a paraver trace `nemo.exe.128tasks.chop1.clustered.codeblocks.fused.folded.rri.prv` that contains the rri timeline. We'll see later how to analyze with Paraver. Finally, a `*.profiling.csv` which contains flat profile data.
 
 For each synthetic instance, a subdirectory is generated: `Cluster_1`, `Cluster_2` and so on.
 Let's move to Cluster 1:
