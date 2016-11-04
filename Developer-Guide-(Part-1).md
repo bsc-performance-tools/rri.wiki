@@ -88,3 +88,22 @@ There is 5 files containing data about the aggregations that are generated:
 - `routines.csv`: file related to the timeline representation: parameter, timestamp, codeline (position in the file)
 - `detailed_partition.csv`: file related to the callstack representation: parameter, aggregate start timestamp, aggregate end timestamp, routine, proportion, callstack level (top is 0, bottom is n)
 
+## Generating visualizations
+
+Visualizations are generated using a R script.
+Let's go back to the root directory
+
+    cd ../..
+
+Now apply the visualization rendering
+
+    rri-visualize -t 4 nemo.exe.128tasks.chop1.clustered.folding.rri
+
+Let's go back to CLuster_1 to see what have changed
+
+    cd *rri/Cluster_1
+    ls
+
+Many `*.pdf` files have been generated
+We distinguish:
+
