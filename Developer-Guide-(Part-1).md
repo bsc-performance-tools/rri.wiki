@@ -59,7 +59,7 @@ General options:
 - -i <file>: enables to apply the process on a single callerdata file. The usage of this parameter is not recommended. See -r instead.
 - -h : print help
 - -o <directory>: enables to change the output directory name. RRI won't erase any existing directory having the same name.
-- -r: apply rri on a single region. Can be used several times to involve several regions. usefull to discard regions that are not a point of interest.
+- -r: apply rri on a single region. Can be used several times to involve several regions. Usefull to discard regions that are not a point of interest.
 
 Aggregation options:
 - -ts [integer]: when performing the aggregation, the time dimension is discretized. More their number increases, more the representation is fine grained, but it also increases the computation time (o2). 100 or 200 are good values.
