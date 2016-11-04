@@ -67,4 +67,24 @@ Aggregation options:
 0 and 1. More it values decreases, more the number of retrieved aggregations increases, but at a higher computation time. 0.001 is a good value. This parameter generally does not need to be tuned.
 - -mp [float]: one of RRI's representation is a timeline showing the main routines over time. These routines are the topmost level routines that have an execution time proportion on the corresponding temporal aggregate above `mp`.
 Decreasing this value tends to select topmore level routines, while increasing it selects bottom level routines.
-A value between 0.6 and 0.8 is generally good.
+I advise a value between 0.6 and 0.9.
+
+RRI generates a new directory (by default `nemo.exe.128tasks.chop1.clustered.folding.rri`).
+Let's see what it contains:
+
+    cd nemo.exe.128tasks.chop1.clustered.folding.rri
+    ls
+
+For each synthetic instance, a subdirectory is generated: `Cluster_1`, `Cluster_2` and so on.
+Let's move to Cluster 1:
+
+    cd Cluster_1
+    ls
+
+There is 5 files:
+- `info.csv`
+- `qualities.csv`
+- `partitions.csv`
+- `routines.csv`
+- `detailed_partition.csv`
+
