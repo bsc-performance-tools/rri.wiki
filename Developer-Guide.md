@@ -17,3 +17,30 @@ The recursive flag enables to automatically retrieve the [lpaggreg](https://gith
     cmake -DCMAKE_INSTALL_PREFIX=/path/to/install/directory ..
     make
     make install
+
+# Taking in hands RRI
+
+## Applying RRI on the Nemo trace
+
+You will find an example trace in `rri/samples`
+
+    cd ../samples
+
+This trace is already clustered. Delete `nemo.exe.128tasks.chop1.clustered.folding`:
+
+    rm nemo.exe.128tasks.chop1.clustered.folding
+
+Now, apply the folding on this trace:
+
+    folding nemo.exe.128tasks.chop1.clustered.folding "Cluster ID"
+
+This generates again `nemo.exe.128tasks.chop1.clustered.folding`, which the folding trace and many files:
+
+- gnuplot files `nemo.exe.128tasks.chop1.clustered.codeblocks.fused.any.any.any.[Cluster].Groupe_0.[counter].gnuplot` showing the temporal behavior of the corresponding _cluster_ as well as the performance _counter_ evolution.
+- csv files: 
+    - *.dump.csv
+    - *.groups.csv
+    - *.interpolate.csv: the performance counter curves interpolated using _Kriging_
+    - *.slope.csv: the performance counter slopes from the interpolate curves
+
+
