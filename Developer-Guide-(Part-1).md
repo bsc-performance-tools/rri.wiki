@@ -5,7 +5,7 @@
 
 # Downloading, compiling and installing RRI
 
-Requires QT4 development package installed on your machine
+Requires QT4 development package installed on your machine as well as R
 
     git clone --recursive https://github.com/bsc-performance-tools/rri
 
