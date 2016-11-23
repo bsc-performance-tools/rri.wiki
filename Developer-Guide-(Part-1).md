@@ -7,7 +7,7 @@
 
 Requires QT4 development package installed on your machine
 
-    git submodule --recursive https://github.com/bsc-performance-tools/rri
+    git clone --recursive https://github.com/bsc-performance-tools/rri
 
 The recursive flag enables to automatically retrieve the [lpaggreg](https://github.com/dosimont/lpaggreg) github repository, which is a dependency. Later, it will be compiled automatically thanks to CMake external project management.
 
