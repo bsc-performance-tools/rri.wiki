@@ -1,7 +1,7 @@
 # Downloading, compiling and/or installing required tools
 
 - [Clustering](https://tools.bsc.es/downloads)
-- [Folding](https://github.com/bsc-performance-tools/folding) from 1.2.1
+- [Folding](https://github.com/bsc-performance-tools/folding) (from 1.2.1)
 
 # Downloading, compiling and installing RRI
 
