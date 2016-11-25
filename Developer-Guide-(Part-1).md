@@ -18,7 +18,7 @@ The recursive flag enables to automatically retrieve the [lpaggreg](https://gith
     make
     make install
 
-You may need to manually set the QT directory, if it is not installed in the default directory. Use the following CMake variables:
+You may need to manually set the QT directory, if it is not installed in a default directory. Use the following CMake variables:
 
     cmake -DCMAKE_INSTALL_PREFIX=/path/to/install/directory -QT_QMAKE_EXECUTABLE=/path/to/qmake/directory ..
 
