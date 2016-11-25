@@ -18,6 +18,12 @@ The recursive flag enables to automatically retrieve the [lpaggreg](https://gith
     make
     make install
 
+You may need to manually set the QT directory, if it is not installed in the default directory. Use the following CMake variables:
+
+    cmake -DCMAKE_INSTALL_PREFIX=/path/to/install/directory -QT_QMAKE_EXECUTABLE=/path/to/qmake/directory ..
+
+    
+
 You may need to install required R packages. We propose an automatic way for doing that, but it requires the administrator rights:
 
     sudo make installR
