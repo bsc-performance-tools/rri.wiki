@@ -18,6 +18,10 @@ The recursive flag enables to automatically retrieve the [lpaggreg](https://gith
     make
     make install
 
+You may need to install R packages. We propose an automatic way for doing that, but it requires the administrator rights:
+
+    sudo make installR
+
 # Taking in hands RRI
 
 ## Applying folding on Nemo trace
