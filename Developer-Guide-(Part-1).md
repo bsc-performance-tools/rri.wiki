@@ -18,9 +18,11 @@ The recursive flag enables to automatically retrieve the [lpaggreg](https://gith
     make
     make install
 
-You may need to install R packages. We propose an automatic way for doing that, but it requires the administrator rights:
+You may need to install required R packages. We propose an automatic way for doing that, but it requires the administrator rights:
 
     sudo make installR
+
+If you prefer a manual installation, the list of required packages is provided by `rri/scripts/rri-install.R`
 
 # Taking in hands RRI
 
